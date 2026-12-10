@@ -1,18 +1,18 @@
 # Waca | Gestão de fundos coletivos
 
-Aplicação web para organizar arrecadações, dividir despesas e acompanhar valores a pagar e a receber. **Guilherme Furlaneti** idealizou o Waca e desenvolveu o backend original em C#/.NET. **Leandro Sampaio** deu continuidade ao produto num beta fechado com frontend React/TypeScript, uma API ampliada e novos fluxos financeiros.
+O Waca é uma aplicação web desenvolvida de forma colaborativa para organizar arrecadações, dividir despesas e acompanhar compromissos financeiros. Reúne três modos em uma interface responsiva, com backend em C#/.NET e persistência em PostgreSQL.
 
 [Ler o case técnico em PDF](docs/Waca_Case_Tecnico_Publico.pdf) · [Assistir à demonstração no portfólio](https://guifurlaneti.github.io/portfolio/#waca-titulo)
 
 ![Waca apresentado em notebook e celular, com a visão de grupos e o resumo de uma vaquinha](screenshots/waca-capa.webp)
 
-*Capa do portfólio. A demonstração usa dados fictícios e representa uma versão anterior do beta.*
+*Capa com capturas demonstrativas do Waca e dados fictícios.*
 
 ## O problema
 
 Em uma viagem ou compra coletiva, conversas e planilhas podem guardar versões diferentes de quem participou, quanto ficou combinado e o que já foi pago. O Waca reúne esses registros para que cada grupo consiga consultar cotas, despesas e saldos no mesmo lugar.
 
-## O que o beta oferece
+## Funcionalidades
 
 | Modo | Fluxo |
 |---|---|
@@ -33,20 +33,13 @@ O Waca registra pagamentos e compromissos. A movimentação do dinheiro acontece
 | [Acertos](screenshots/acertos.webp) | Compromissos em aberto e acompanhamento das parcelas. |
 | [Experiência móvel](screenshots/mobile.webp) | Início e detalhe de uma Vaquinha em duas telas de celular. |
 
-As telas vieram do material já exibido no portfólio. Alguns rótulos antigos, como “Rats” e “Waquinha”, permanecem nas imagens. A interface do beta auditado usa **Vaquinha**, **Rateio** e **Acertos**. O vídeo de 23 segundos, montado a partir das capturas, fica no modal de demonstração do Waca no portfólio.
+As capturas demonstrativas usam dados fictícios. O vídeo de 23 segundos é uma montagem de telas, sem áudio, disponível no modal de demonstração do portfólio.
 
 ## Arquitetura e tecnologias
 
 O frontend usa **React 19, TypeScript e Vite**. A API usa **C#/.NET 10 e ASP.NET Core**. O backend mantém a separação entre domínio, aplicação, infraestrutura e API, com **Entity Framework Core e PostgreSQL** para persistência.
 
-O domínio concentra regras como representação monetária e limites da participação. A aplicação coordena os casos de uso, a API aplica o contexto de acesso, e a infraestrutura registra as operações. O acesso ao beta usa contas provisionadas e sessões persistidas. [Arquitetura e decisões](docs/arquitetura.md)
-
-## Evolução e contribuições
-
-- **Guilherme Furlaneti** idealizou o produto e desenvolveu a arquitetura e o backend original em C#/.NET. Modelou valores monetários e participações, implementou os casos iniciais de criação e listagem de vaquinhas, a persistência em EF Core e PostgreSQL, a autenticação por código temporário, a persistência e revogação de sessões, testes e CI.
-- **Leandro Sampaio** deu continuidade ao beta fechado com frontend React/TypeScript, ampliação da API e persistência dos fluxos de Vaquinha, Rateio e Acertos. Evoluiu o acesso, o acompanhamento de convites e a administração de contas com auditoria.
-
-[Evolução e créditos por etapa](docs/evolucao-e-creditos.md) · [Repositório público da base original](https://github.com/GuiFurlaneti/Waca)
+O domínio reúne regras de valores monetários e participação. A aplicação coordena os casos de uso, a API verifica o contexto de acesso e a infraestrutura registra as operações. O acesso ao beta é restrito a contas provisionadas, com sessões persistidas e revogáveis. [Arquitetura](docs/arquitetura.md) · [Decisões de produto](docs/evolucao-e-creditos.md)
 
 ## Evidências e limites
 

@@ -1,13 +1,11 @@
-# Evolução e créditos
+# Decisões de produto
 
-| Etapa | Escopo verificado |
+O Waca usa três modos para distinguir metas coletivas, despesas compartilhadas e compromissos pessoais. Cada modo organiza valores e participantes conforme o que precisa ser acompanhado.
+
+| Modo | Decisão |
 |---|---|
-| Fundação autoral | Guilherme Furlaneti idealizou o Waca e desenvolveu a base em C#/.NET, com modelagem monetária e de participações, criação/listagem inicial de vaquinhas, persistência em PostgreSQL, autenticação por código, sessões e revogação, testes e CI. |
-| Incorporação da interface | A evolução registrada sob a conta de Leandro Sampaio acrescentou React/TypeScript, a API de negócio e a persistência de convites, contribuições, Rateio e Acertos. A arquitetura de base permaneceu reconhecível. |
-| Refinamentos do beta | O histórico da continuidade documenta acesso por CPF e senha, expansão de permissões, painel, acompanhamento de convites e novas operações de Acertos, incluindo entrada e reversão de quitação. |
+| **Vaquinha** | A meta do grupo, a cota individual e o que cada participante já contribuiu aparecem como valores distintos. Isso permite acompanhar o progresso coletivo e quanto ainda falta para cada pessoa. |
+| **Rateio** | O saldo considera o valor adiantado e a parte devida por cada participante da despesa. Por exemplo, se uma pessoa adianta R$ 90 numa divisão igual entre três pessoas, sua parte é R$ 30 e o saldo a receber é R$ 60. |
+| **Acertos** | Os compromissos são pessoais e podem ser acompanhados por parcela. A reversão da quitação reabre o saldo afetado e preserva pagamentos registrados antes dela. |
 
-O repositório público original e seus PRs sustentam o recorte autoral. O beta conserva essa história e registra os desenvolvimentos posteriores. O histórico registra a associação das entregas às contas e aos diffs. A autoria individual de trabalho anterior a um commit concentrado e de cada peça visual tem evidência limitada.
-
-A versão demonstrada no portfólio usa dados sintéticos e precede algumas melhorias de nomenclatura e interface. As capturas preservam os rótulos da versão em que foram feitas.
-
-[Código e histórico da base original](https://github.com/GuiFurlaneti/Waca) · [Portfólio](https://guifurlaneti.github.io/portfolio/#waca-titulo)
+O sistema registra os valores e as operações. A movimentação financeira é feita fora da aplicação. Os controles de acesso e as regras de persistência determinam quem pode consultar ou alterar cada registro. [Arquitetura](arquitetura.md) · [Evidências técnicas](evidencias-tecnicas.md)

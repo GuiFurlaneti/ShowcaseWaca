@@ -2,7 +2,7 @@
 
 ## Mídia e dados
 
-A galeria reaproveita a capa e as telas já exibidas no portfólio. O vídeo é acessado pelo portfólio, que mantém a versão publicada. Nomes, valores, grupos e compromissos da demonstração são fictícios. A nomenclatura antiga visível em algumas telas pertence àquela versão.
+A galeria reúne a capa e as telas demonstrativas do portfólio. O vídeo é uma montagem dessas telas. Nomes, valores, grupos e compromissos da demonstração são fictícios.
 
 Este pacote reúne texto, mídia, o case e um manifesto. O código do beta, os dados persistidos e a configuração de infraestrutura ficam no ambiente privado. A documentação resume a arquitetura sem divulgar rotas administrativas, credenciais ou endereços internos.
 
