@@ -1,0 +1,113 @@
+{
+  "pacote": "ShowcaseWaca",
+  "versao": "1.0.0",
+  "revisao": "2026-12-10",
+  "escopo_dos_hashes": "Todos os arquivos do pacote, exceto este manifesto.",
+  "midia": {
+    "origem": "https://guifurlaneti.github.io/portfolio/#waca-titulo",
+    "revisao_publica_do_portfolio": "f13cf7f6af0d66723b8bc26abe3c3f45e9475bb5",
+    "contexto": "Versão demonstrativa anterior com dados fictícios. Rótulos históricos preservados.",
+    "uso": "A mídia já foi exibida no portfólio. A reutilização das seis imagens e a referência ao vídeo foram aprovadas para este showcase.",
+    "video_referenciado": {
+      "arquivo_no_portfolio": "media/waca-beta-demonstracao.mp4",
+      "segundos": 23,
+      "largura": 1920,
+      "altura": 1080,
+      "quadros_por_segundo": 24,
+      "audio": false,
+      "incluido_no_zip": false
+    }
+  },
+  "validacao": {
+    "webps_decodificados_e_conferidos_visualmente": 6,
+    "webps_identicos_aos_arquivos_do_portfolio": 6,
+    "links_relativos_em_markdown": 14,
+    "destinos_publicos_em_markdown": 5,
+    "destinos_http_verificados": "Portfólio, perfil, Waca original e CI histórica retornaram HTTP 200. A âncora do Waca e a referência ao vídeo constam no HTML do portfólio.",
+    "paginas_pdf_a4_renderizadas_e_revisadas_visualmente": 4,
+    "links_clicaveis_no_pdf": 4,
+    "integridade_zip": "CRC, lista permitida e igualdade de bytes com a pasta local.",
+    "privacidade": "Lista de arquivos permitidos, revisão visual das mídias e varredura de texto e metadados. A atribuição de autoria segue as contribuições documentadas.",
+    "codigo_e_configuracao_privados_no_pacote": false
+  },
+  "arquivos": [
+    {
+      "arquivo": "README.md",
+      "bytes": 4713,
+      "sha256": "caf46732959cf5f7f133cbfa21f5dd40a9f88fc17506d3f03a5d19f3f5dcd076"
+    },
+    {
+      "arquivo": "docs/Waca_Case_Tecnico_Publico.pdf",
+      "bytes": 1999831,
+      "sha256": "2b971234e626f0a7bc58edf898905ce71f80672809bc9c6fb7b9c386cba96b53"
+    },
+    {
+      "arquivo": "docs/arquitetura.md",
+      "bytes": 2315,
+      "sha256": "67fae23fefe663fd17e014a9bddbaaa39796ade9d196108bbfece350db5c31a5"
+    },
+    {
+      "arquivo": "docs/evidencias-tecnicas.md",
+      "bytes": 1900,
+      "sha256": "6ab4f53a13325eded36a6a622ee97fa1f40f257117a33bcacd9d2e55cbd72d29"
+    },
+    {
+      "arquivo": "docs/evolucao-e-creditos.md",
+      "bytes": 1491,
+      "sha256": "cbb1b1bf5d8282390432043312730f3934dd564e426198ab6bae24b4ebac6cb5"
+    },
+    {
+      "arquivo": "docs/privacidade-e-limitacoes.md",
+      "bytes": 1252,
+      "sha256": "06649177ca1ceb58f6552982b3271b03d0991bc180a3762a9af14f2f8670b7ab"
+    },
+    {
+      "arquivo": "screenshots/acertos.webp",
+      "bytes": 63750,
+      "sha256": "6732a5dd2b5a687bcb70a18100e9dcb3d52bed1202018cdf5f7115b3de7d1fa8",
+      "origem_portfolio": "img/secao-projetos/waca/beta/waca-beta-04-acertos.webp",
+      "largura": 1100,
+      "altura": 1484
+    },
+    {
+      "arquivo": "screenshots/inicio.webp",
+      "bytes": 66050,
+      "sha256": "baec0c9138c0cd1b9642b8d6f02a2b28debe88f15628a6bd5eacd9a5387ab495",
+      "origem_portfolio": "img/secao-projetos/waca/beta/waca-beta-01-inicio.webp",
+      "largura": 1100,
+      "altura": 1228
+    },
+    {
+      "arquivo": "screenshots/mobile.webp",
+      "bytes": 78498,
+      "sha256": "8f347ca5dcf50bbee03e299e2e095291a47a53c1d9a1046671715ab405cdf167",
+      "origem_portfolio": "img/secao-projetos/waca/beta/waca-beta-05-mobile.webp",
+      "largura": 1280,
+      "altura": 1040
+    },
+    {
+      "arquivo": "screenshots/rateio.webp",
+      "bytes": 58172,
+      "sha256": "a41d6ad9e3c70cb950d2056e76ab0991b5a40c36c8bf213e005f083a69ec9b41",
+      "origem_portfolio": "img/secao-projetos/waca/beta/waca-beta-03-rats.webp",
+      "largura": 1100,
+      "altura": 1228
+    },
+    {
+      "arquivo": "screenshots/vaquinha.webp",
+      "bytes": 65770,
+      "sha256": "ae190a75cd8362dd2c9f80d37f56202bb1971b47cc227fd2859948c2e510094e",
+      "origem_portfolio": "img/secao-projetos/waca/beta/waca-beta-02-waquinha.webp",
+      "largura": 1100,
+      "altura": 1484
+    },
+    {
+      "arquivo": "screenshots/waca-capa.webp",
+      "bytes": 60314,
+      "sha256": "1ce74bb1ea02b14a7b33e4120f714d379c616c3f9afb2f1012abfbfbf3ddc77e",
+      "origem_portfolio": "img/secao-projetos/waca/beta/waca-beta-capa.webp",
+      "largura": 1600,
+      "altura": 900
+    }
+  ]
+}
