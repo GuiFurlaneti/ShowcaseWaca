@@ -6,7 +6,7 @@
   "midia": {
     "origem": "https://guifurlaneti.github.io/portfolio/#waca-titulo",
     "revisao_publica_do_portfolio": "f13cf7f6af0d66723b8bc26abe3c3f45e9475bb5",
-    "contexto": "Versão demonstrativa anterior com dados fictícios. Rótulos históricos preservados.",
+    "contexto": "Capturas demonstrativas do Waca com dados fictícios.",
     "uso": "A mídia já foi exibida no portfólio. A reutilização das seis imagens e a referência ao vídeo foram aprovadas para este showcase.",
     "video_referenciado": {
       "arquivo_no_portfolio": "media/waca-beta-demonstracao.mp4",
@@ -21,45 +21,45 @@
   "validacao": {
     "webps_decodificados_e_conferidos_visualmente": 6,
     "webps_identicos_aos_arquivos_do_portfolio": 6,
-    "links_relativos_em_markdown": 14,
-    "destinos_publicos_em_markdown": 5,
-    "destinos_http_verificados": "Portfólio, perfil, Waca original e CI histórica retornaram HTTP 200. A âncora do Waca e a referência ao vídeo constam no HTML do portfólio.",
+    "links_relativos_em_markdown": 17,
+    "destinos_publicos_em_markdown": 4,
+    "destinos_http_verificados": "Portfólio, perfil, documentação técnica e execução pública de CI retornaram HTTP 200. A âncora do Waca e a referência ao vídeo constam no HTML do portfólio.",
     "paginas_pdf_a4_renderizadas_e_revisadas_visualmente": 4,
     "links_clicaveis_no_pdf": 4,
-    "integridade_zip": "CRC, lista permitida e igualdade de bytes com a pasta local.",
-    "privacidade": "Lista de arquivos permitidos, revisão visual das mídias e varredura de texto e metadados. A atribuição de autoria segue as contribuições documentadas.",
-    "codigo_e_configuracao_privados_no_pacote": false
+    "privacidade": "Lista de arquivos permitidos, revisão visual das mídias e varredura de texto e metadados.",
+    "codigo_e_configuracao_privados_no_pacote": false,
+    "integridade_do_pacote": "Lista de arquivos permitidos, verificação de tamanho e SHA-256."
   },
   "arquivos": [
     {
       "arquivo": "README.md",
-      "bytes": 4713,
-      "sha256": "caf46732959cf5f7f133cbfa21f5dd40a9f88fc17506d3f03a5d19f3f5dcd076"
+      "bytes": 3684,
+      "sha256": "e9af435b60228d23f483a50d397f053cc9769bba21e3273bf569b0d53e0cc03b"
     },
     {
       "arquivo": "docs/Waca_Case_Tecnico_Publico.pdf",
-      "bytes": 1999831,
-      "sha256": "2b971234e626f0a7bc58edf898905ce71f80672809bc9c6fb7b9c386cba96b53"
+      "bytes": 1999446,
+      "sha256": "b2346b2bf3a2df276e4481d8e07f8e69b8dd0ad78be3ca29119842d4829b21ac"
     },
     {
       "arquivo": "docs/arquitetura.md",
-      "bytes": 2315,
-      "sha256": "67fae23fefe663fd17e014a9bddbaaa39796ade9d196108bbfece350db5c31a5"
+      "bytes": 2329,
+      "sha256": "75850f063653b29ea40c39a2085db68f5fff9c87ecca3b0b5b81b4853610e884"
     },
     {
       "arquivo": "docs/evidencias-tecnicas.md",
-      "bytes": 1900,
-      "sha256": "6ab4f53a13325eded36a6a622ee97fa1f40f257117a33bcacd9d2e55cbd72d29"
+      "bytes": 1909,
+      "sha256": "75f5e250e8233472c630f1af62d83a1c59d675b484844594c2f08836177b0e4a"
     },
     {
       "arquivo": "docs/evolucao-e-creditos.md",
-      "bytes": 1491,
-      "sha256": "cbb1b1bf5d8282390432043312730f3934dd564e426198ab6bae24b4ebac6cb5"
+      "bytes": 1168,
+      "sha256": "43a5e40b5f69e05ddddf078dbceecfdda916a165910740a9a6fed2ba5ace1e44"
     },
     {
       "arquivo": "docs/privacidade-e-limitacoes.md",
-      "bytes": 1252,
-      "sha256": "06649177ca1ceb58f6552982b3271b03d0991bc180a3762a9af14f2f8670b7ab"
+      "bytes": 1143,
+      "sha256": "2acf4c780bf1f379c9e842c89bb11fd5eb25addd2571e7faa02c74c57b330235"
     },
     {
       "arquivo": "screenshots/acertos.webp",

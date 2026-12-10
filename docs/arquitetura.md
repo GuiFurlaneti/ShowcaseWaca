@@ -1,6 +1,6 @@
 # Arquitetura do Waca
 
-A base em C#/.NET separa regras financeiras, casos de uso, infraestrutura e transporte HTTP. Na evolução colaborativa, a interface React/TypeScript passou a consumir a API na mesma origem e a usar sessões autenticadas.
+O Waca separa regras financeiras, casos de uso, infraestrutura e transporte HTTP. A interface em React e TypeScript consome a API em C#/.NET na mesma origem e usa sessões autenticadas.
 
 | Parte | Responsabilidade |
 |---|---|
@@ -19,4 +19,4 @@ A API compõe Aplicação e Infraestrutura. Aplicação referencia Domínio e de
 - **Contexto de acesso.** O beta usa contas provisionadas, senha e sessão persistida. A API diferencia o titular de um compromisso pessoal, o membro de um grupo e quem pode administrá-lo. Os testes exercitam cenários de acesso conforme o recurso.
 - **Idempotência e transações.** Fluxos financeiros com chave de idempotência tratam tentativas repetidas. Operações que mudam múltiplos registros são persistidas de forma transacional quando a regra exige.
 
-[Evidências e escopo verificado](evidencias-tecnicas.md) · [Case técnico em PDF](Waca_Case_Tecnico_Publico.pdf)
+[Decisões de produto](evolucao-e-creditos.md) · [Evidências e escopo verificado](evidencias-tecnicas.md) · [Case técnico em PDF](Waca_Case_Tecnico_Publico.pdf)
